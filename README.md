@@ -1,16 +1,18 @@
-## Hi there 👋
+🚧 **Status (Dec 2026):** Setting up workspace and migrating repos.
 
-<!--
-**donaldofalcao/donaldofalcao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### Philosophy
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A system should stay secure even if everything about it, except the key, is public knowledge. This belief drew me to open source.
+
+### Workflow
+
+I’m not a fan of vibe coding. I prefer modular programming with proper debugging, relying on Gemini to organize my thoughts and map out projects. Without control, autocomplete becomes an automatic generator that overrides your reasoning.
+
+### Milestones
+
+- **2020:** Completed a Master’s degree in Translation.
+- **2021:** Started coding in earnest in Python with Copilot.
+- **2025:** Shipped Eugraphios CAT tool into the wild.
+- **2026:** Joined GitHub with a fresh batch of tools to share.
