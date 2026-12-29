@@ -1,10 +1,10 @@
-### Philosophy
+### What I Do
 
-A system should stay secure even if everything about it, except the key, is public knowledge. This belief drew me to open source.
+I build Python applications at the intersection of computational linguistics, NLP, and translation technology.
 
-### Workflow
+### How I Work
 
-I’m not a fan of vibe coding. I prefer modular programming with proper debugging, relying on Gemini to organize my thoughts and map out projects. Without control, autocomplete becomes an automatic generator that overrides your reasoning.
+I’m not a fan of blindly accepting generated code. I rely on modular design and proper debugging, using Gemini to organize my thoughts and structure complex pipelines. In linguistic software, precision matters, so I prefer understanding every block over letting autocomplete take the wheel.
 
 ### Milestones
 
