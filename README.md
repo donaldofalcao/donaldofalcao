@@ -1,7 +1,3 @@
-🚧 **Status (Dec 2026):** Setting up workspace and migrating repos.
-
----
-
 ### Philosophy
 
 A system should stay secure even if everything about it, except the key, is public knowledge. This belief drew me to open source.
